@@ -5,7 +5,7 @@ import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 
 const config: Config = {
-  title: 'Welcome to Astar',
+  title: 'Astar Docs',
   tagline: 'Here you can find documentation about the Astar Collective and its ecosystem.',
   favicon: 'img/fav.png',
 
@@ -75,6 +75,9 @@ const config: Config = {
           routeBasePath: 'docs',
           sidebarPath: './sidebars.ts',
           editUrl: 'https://github.com/AstarNetwork/astar-docs/tree/main/',
+          // Shows "Last updated" on each doc and feeds the sitemap <lastmod>. Needed because with
+          // future.v4 (git-eager VCS) the sitemap's own git lookup misses and emits no lastmod.
+          showLastUpdateTime: true,
           remarkPlugins: [remarkMath],
           rehypePlugins: [rehypeKatex],
         },
@@ -84,6 +87,10 @@ const config: Config = {
         },
         theme: {
           customCss: './src/css/custom.css',
+        },
+        sitemap: {
+          // Per-page <lastmod> from each file's last git commit; needs full git history in CI (fetch-depth: 0).
+          lastmod: 'date',
         },
       } satisfies Preset.Options,
     ],
