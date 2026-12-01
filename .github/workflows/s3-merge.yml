@@ -9,6 +9,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          # Full history so the sitemap <lastmod> reflects each page's last commit, not the build date.
+          fetch-depth: 0
         
       - name: Setup workspace and build
         uses: ./.github/actions/setup-workspace

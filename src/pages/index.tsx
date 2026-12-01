@@ -10,7 +10,7 @@ export default function Home(): JSX.Element {
   const { siteConfig } = useDocusaurusContext();
   return (
     <Layout
-      title={`${siteConfig.title}`}
+      title="Astar Network user and developer docs"
       description="Astar Collective Official Documentation with user guides, tutorials, technical information, and tools for developers."
     >
       <div className={styles.contentWrapper}>
