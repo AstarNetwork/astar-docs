@@ -2,8 +2,12 @@
 sidebar_position: 2
 sidebar_label: Burndrop PoC
 title: Burndrop PoC FAQs
-description: Answers to the most common questions about the Burndrop Proof-of-Conviction on Astar Network.
+description: "Answers to common questions about the Burndrop Proof-of-Conviction on Astar Network, which ran from December 2025 to January 2026 and has ended."
 ---
+
+:::info[Update]
+The Burndrop PoC ran from 17 December 2025 to 18 January 2026 and has ended. For the latest update, see [State of Burndrop](https://forum.astar.network/t/state-of-burndrop/9514/42) on the Astar Forum. Any next steps will be shared on official Astar channels once finalised.
+:::
 
 Welcome to the **Burndrop PoC FAQ**. Here you'll find answers to the most common questions about how the Burndrop PoC works, who can participate, and what to expect.
 

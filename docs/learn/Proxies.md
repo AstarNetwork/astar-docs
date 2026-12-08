@@ -1,5 +1,6 @@
 ---
 sidebar_position: 8
+description: "Proxy accounts on Astar Network: let one account act for another with limited permissions. Proxy types, extrinsics and step-by-step tutorials."
 ---
 # Proxy accounts
 

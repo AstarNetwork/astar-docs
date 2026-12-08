@@ -1,5 +1,6 @@
 ---
 sidebar_position: 6
+description: "XCM xTokens precompile on Astar EVM: the Solidity interface that lets smart contracts transfer assets to other Polkadot chains through XCM."
 ---
 
 # XCM - xTokens

@@ -1,6 +1,7 @@
 ---
 title: User Guides and Tutorials
 position: 2
+description: "Step-by-step user guides for Astar Network and Soneium: Astar Portal, ASTR and XCM transfers, dApp Staking, bridging and Soneium dApps."
 ---
 
 Welcome to the **User Guides and Tutorials** section.

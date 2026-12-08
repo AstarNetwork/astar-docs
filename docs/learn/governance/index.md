@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Overview
+description: "Onchain governance on Astar Network: how ASTR holders, elected councils and the technical committee decide on parameters, treasury and dApp Staking."
 ---
 
 Astar Network uses onchain governance to manage protocol parameters, treasury allocation, and dApp Staking eligibility. Decisions are made by ASTR token holders through referenda, supported by elected councils and a technical committee.

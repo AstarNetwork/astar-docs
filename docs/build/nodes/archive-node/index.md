@@ -1,3 +1,7 @@
+---
+description: "Run an Astar Network archive node: it stores the full block history and serves as an RPC endpoint for dApps, indexers and block explorers."
+---
+
 # Archive Node
 
 import Tabs from '@theme/Tabs';

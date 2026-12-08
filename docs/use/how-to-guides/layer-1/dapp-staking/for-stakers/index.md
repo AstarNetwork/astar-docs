@@ -1,3 +1,7 @@
+---
+description: "dApp Staking for stakers: how to stake ASTR on your favourite dApps through the Astar Portal, manage your stake and rewards, and unstake."
+---
+
 import Figure from "/src/components/figure"
 
 # For Stakers

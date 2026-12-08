@@ -2,6 +2,7 @@
 sidebar_position: 4
 sidebar_label: Enkrypt
 title: Install Enkrypt Wallet
+description: "Install the Enkrypt browser wallet by MEW and connect it to Astar Network to manage ASTR, tokens and NFTs and use Astar dApps."
 ---
 
 # Enkrypt Wallet

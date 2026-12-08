@@ -1,3 +1,7 @@
+---
+description: "Set up your Astar Network development environment: local network, Shibuya faucet, RPC endpoints, Chopsticks, light client and Zombienet testing."
+---
+
 import Figure from "/src/components/figure"
 
 # Set up the Development Environment

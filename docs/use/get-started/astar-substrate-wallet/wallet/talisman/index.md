@@ -2,6 +2,7 @@
 sidebar_position: 6
 sidebar_label: Talisman
 title: Create an Astar wallet on Talisman
+description: "Create an Astar wallet on Talisman, a browser wallet for Polkadot and Ethereum, and use it to store, send and receive ASTR on Astar Network."
 ---
 
 import Figure from '/src/components/figure'

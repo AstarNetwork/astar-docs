@@ -1,5 +1,6 @@
 ---
 sidebar_position: 3
+description: "ASTR, the native token of Astar Network: initial supply, genesis allocation, 18 decimals, and Tokenomics 3.0 inflation capped at 5.5% per year."
 ---
 # Astar Token
 

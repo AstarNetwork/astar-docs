@@ -2,6 +2,7 @@
 sidebar_position: 2
 sidebar_label: Ledger
 title: Interact with Ledger on Astar EVM using MetaMask
+description: "Use a Ledger device with MetaMask on Astar EVM: add the network, connect the Ledger Ethereum app, and sign Astar EVM transactions securely."
 ---
 
 import Figure from '/src/components/figure'

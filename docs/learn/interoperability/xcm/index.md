@@ -1,3 +1,7 @@
+---
+description: "XCM on Astar Network: the cross-consensus message format for asset transfers, message passing and remote calls between Polkadot chains and beyond."
+---
+
 # XCM
 
 ## Basic information

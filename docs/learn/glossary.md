@@ -1,5 +1,6 @@
 ---
 sidebar_position: 5
+description: "Glossary of Astar Network and Polkadot terms: archive node, ASTR, bridge, collator, cross-chain, dApp Staking, parachain, XCM and more."
 ---
 
 # Glossary

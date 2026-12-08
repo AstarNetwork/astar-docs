@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: Tokenomics 3.0
+description: "Tokenomics 3.0, live since March 2026: ASTR inflation capped at 5.5% with block-by-block emission decay, and restructured dApp Staking rewards."
 ---
 
 ## Overview
