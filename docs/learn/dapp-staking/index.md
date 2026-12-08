@@ -1,6 +1,7 @@
 ---
 sidebar_position: 1
 title: dApp Staking Overview
+description: "dApp Staking on Astar Network: how ASTR holders stake on dApps, how developers earn a basic income from inflation, and how rewards are shared."
 ---
 
 ## What is dApp Staking

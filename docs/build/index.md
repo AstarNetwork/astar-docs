@@ -1,3 +1,7 @@
+---
+description: "Build on Astar Network: EVM smart contracts, Polkadot interoperability through XCM, RPC endpoints, developer tooling, integrations and node operation."
+---
+
 # Build on Astar
 
 ## Why build on Astar?

@@ -1,3 +1,7 @@
+---
+description: "Astar Hacker Guide: a reading path through the Astar docs for developer onboarding, hackathon participants and new team members building on Astar."
+---
+
 # Astar Hacker Guide
 Welcome to Web3!
 ## What is this Guide all about?

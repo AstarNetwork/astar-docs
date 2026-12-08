@@ -1,3 +1,7 @@
+---
+description: "Learn the fundamentals of Astar: Astar Network architecture, ASTR, accounts, dApp Staking, tokenomics, governance, XCM interoperability and networks."
+---
+
 # Learn
 
 Greetings! Welcome to the educational section of the Astar Docs.

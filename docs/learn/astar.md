@@ -1,6 +1,6 @@
 ---
 sidebar_position: 1
-description: Learn what is the Astar Collective.
+description: "What is Astar: a web3 collective building products that bring users onchain, anchored by Astar Network, with ASTR as its economic and governance token."
 image: /img/astar-preview.png
 ---
 

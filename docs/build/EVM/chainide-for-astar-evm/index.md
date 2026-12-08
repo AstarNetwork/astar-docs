@@ -1,3 +1,7 @@
+---
+description: "ChainIDE for Astar is a cloud-based IDE for Astar EVM with templates and tutorials to write, compile and deploy smart contracts from the browser."
+---
+
 import Figure from '/src/components/figure'
 
 # ChainIDE for Astar EVM

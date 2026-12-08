@@ -2,6 +2,7 @@
 sidebar_position: 2
 sidebar_label: Ledger
 title: Interact with Ledger using Astar Native Accounts
+description: "Use a Ledger device with an Astar native (Substrate) account through the Polkadot Ledger app. Ledger Live does not support Astar accounts."
 ---
 import Figure from "/src/components/figure"
 

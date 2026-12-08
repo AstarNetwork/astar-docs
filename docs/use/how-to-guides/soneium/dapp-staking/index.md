@@ -1,5 +1,6 @@
 ---
 title: How to do staking on Soneium
+description: "Astar dApp Staking on Soneium: how it works, which applications offer it on Soneium, and the role the ASTR token plays in the process."
 ---
 
 ## 1. Overview

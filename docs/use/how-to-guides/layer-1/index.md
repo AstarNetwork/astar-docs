@@ -2,6 +2,7 @@
 sidebar_position: 1
 sidebar_label: Astar Network
 title: Interact with Astar Network (Substrate)
+description: "How-to guides for Astar Network: navigate the Astar Portal, transfer and manage ASTR and other tokens, and take part in dApp Staking."
 ---
 
 ### What is Astar Network

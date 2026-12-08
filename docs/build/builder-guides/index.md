@@ -1,5 +1,5 @@
 ---
-description: Step-by-step builder guides for Astar Network, covering local development with Hardhat, Remix and Truffle, Astar Portal and Sidecar integrations, hackathon starters, and multi-chain testing with Zombienet.
+description: "Step-by-step builder guides for Astar Network: local development with Hardhat, Remix or Truffle, Portal and Sidecar integration, and Zombienet testing."
 ---
 
 # Builder Guides

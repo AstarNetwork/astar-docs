@@ -1,5 +1,6 @@
 ---
 sidebar_position: 1
+description: "Precompiled contracts on Astar EVM: Ethereum precompiles 0x01 to 0x08 plus Astar-specific ones for dApp Staking, XCM, XC20 assets and signatures."
 ---
 
 # Precompiles

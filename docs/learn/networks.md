@@ -1,5 +1,6 @@
 ---
 sidebar_position: 6
+description: "Astar Network family: local networks, the Shibuya testnet, and the Astar Network and Soneium mainnets, with the details you need to choose where to build."
 ---
 
 # Networks

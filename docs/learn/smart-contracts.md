@@ -1,5 +1,6 @@
 ---
 sidebar_position: 9
+description: "Smart contracts on Astar Network: EVM support for Solidity and standard tooling, how blocks and finality work, and the October 2026 Wasm wind-down."
 ---
 # Smart Contracts
 

@@ -1,5 +1,6 @@
 ---
 title: How to transfer on Soneium
+description: "Transfer tokens to and from Soneium: move ASTR between Astar Network and Soneium, and bridge assets from Ethereum and other Superchain L2s."
 ---
 
 ## 1. Overview

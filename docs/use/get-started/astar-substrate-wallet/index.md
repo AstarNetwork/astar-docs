@@ -2,6 +2,7 @@
 sidebar_position: 4
 sidebar_label: Astar Substrate - Choose your wallet
 title: Astar Substrate - Choose your wallet
+description: "Choose a Substrate wallet for Astar Network: setup guides for Polkadot.js, Ledger, SubWallet, Talisman, PolkaSafe multisig and mobile wallets."
 ---
 
 In this section, you will find comprehensive guides to choose, install, and use a range of Substrate wallet providers, including standard wallets, multisig wallets, and mobile wallets. 

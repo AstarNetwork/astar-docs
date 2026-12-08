@@ -1,3 +1,7 @@
+---
+description: "dApp Staking for developers: requirements and registration to list your dApp on Astar dApp Staking, then managing it and claiming developer rewards."
+---
+
 import Figure from "/src/components/figure"
 
 # For Developers

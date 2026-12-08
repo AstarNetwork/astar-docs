@@ -1,5 +1,6 @@
 ---
 sidebar_position: 2
+description: "Accounts on Astar Network: how private and public keys work, Substrate and EVM (H160) address formats, and how to keep your keys safe."
 ---
 # Accounts
 ## Overview

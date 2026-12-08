@@ -2,6 +2,7 @@
 sidebar_position: 1
 sidebar_label: Get Started
 title: Get Started on Astar network
+description: "Get started on Astar Network: choose a Substrate or EVM wallet such as MetaMask, Ledger, Polkadot.js or SubWallet, and set it up step by step."
 ---
 
 Welcome to the **Get Started** section.

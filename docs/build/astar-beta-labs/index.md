@@ -1,3 +1,7 @@
+---
+description: "Astar Beta Labs collects experimental Astar Network features that are still in development and may only be available on the Shibuya testnet."
+---
+
 # Astar Beta Labs
 
 ## Overview

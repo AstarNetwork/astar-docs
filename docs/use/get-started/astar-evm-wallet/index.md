@@ -2,6 +2,7 @@
 sidebar_position: 3
 sidebar_label: Astar EVM - Choose your wallet
 title: Astar EVM - Choose your wallet
+description: "Choose an EVM wallet for Astar Network: step-by-step setup guides for MetaMask and Ledger to hold ASTR and use EVM dApps on Astar."
 ---
 
 In this section, you will find comprehensive guides to choose, install, and use different Ethereum Virtual Machine (EVM) wallet providers, including standard wallets, multisig wallets, and mobile wallets. 

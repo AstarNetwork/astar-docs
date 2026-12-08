@@ -2,6 +2,7 @@
 sidebar_position: 7
 sidebar_label: Fearless
 title: Create an Astar wallet on Fearless
+description: "Create an Astar wallet on Fearless Wallet, a multi-chain wallet for iOS, Android and Chrome, and use it to hold and transfer ASTR."
 ---
 
 import Figure from '/src/components/figure'

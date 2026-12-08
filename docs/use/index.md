@@ -1,3 +1,7 @@
+---
+description: "User guides for Astar: create Substrate and EVM wallets, use the Astar Portal, stake on dApps, take part in governance and bridge to Soneium."
+---
+
 # Use
 
 ## Overview

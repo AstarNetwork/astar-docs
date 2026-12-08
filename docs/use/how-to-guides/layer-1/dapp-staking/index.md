@@ -2,6 +2,7 @@
 sidebar_position: 2
 sidebar_label: dApp Staking
 title: Astar dApp Staking
+description: "Astar dApp Staking guides: how stakers nominate ASTR to dApps and earn rewards, and how developers register a dApp and claim their share."
 ---
 
 ## What is dApp Staking

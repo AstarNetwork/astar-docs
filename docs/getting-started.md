@@ -1,5 +1,6 @@
 ---
 sidebar_position: 1
+description: "Get started with Astar: what the Astar Collective is, the role of Astar Network and the ASTR token, and where to find guides for users and builders."
 ---
 
 # Getting Started

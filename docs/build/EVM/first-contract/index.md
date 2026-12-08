@@ -1,3 +1,7 @@
+---
+description: "Tutorial: develop and deploy your first Solidity smart contract on Astar EVM, from setting up the wallet and tooling to deploying and verifying it."
+---
+
 # Develop and Deploy your First Smart Contract on Astar/Shiden EVM
 
 ## Introduction

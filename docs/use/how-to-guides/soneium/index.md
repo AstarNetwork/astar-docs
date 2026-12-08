@@ -2,6 +2,7 @@
 sidebar_position: 2
 sidebar_label: Soneium
 title: Interact with Soneium
+description: "Soneium is an Ethereum Layer 2 on the OP Stack, co-founded by Sony Group and Startale. Guides to bridge ASTR, stake and use dApps on Soneium."
 ---
 
 ## 1. What is Soneium

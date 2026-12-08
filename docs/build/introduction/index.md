@@ -1,3 +1,7 @@
+---
+description: "Introduction to building on Astar Network: background knowledge you need, how the build documentation is organised, and where to start."
+---
+
 # Introduction
 
 To make use of this documentation effectively, you should possess a general understanding of programming basics. The programming languages used throughout are mainly Rust and JavaScript, for which previous knowledge is not necessary, but would be highly beneficial. You should also know how to use MetaMask, manage accounts and balances, and interact with the Ethereum Virtual Machine.
